@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.vscode/
+.env
+*.log
+
+# credenciais locais (só a pasta backend/config, não o pacote Java "config")
+/config/
